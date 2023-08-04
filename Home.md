@@ -16,5 +16,7 @@ in the wink of an eye!
 
 Please consult the [readme in the tdd-katas folder](./tdd-katas/README.md)
 to learn more about which katas address which topics at which difficulty 
-level and how they relate to the 
-[24 key capabilities to drive improvement in software delivery](https://itrevolution.com/articles/24-key-capabilities-to-drive-improvement-in-software-delivery/).
+level.
+
+Learn more about how these katas relate to the 
+[24 key capabilities to drive improvement in software delivery](https://itrevolution.com/articles/24-key-capabilities-to-drive-improvement-in-software-delivery/) [on this Wiki page](https://github.com/zhendrikse/tdd/wiki/The-Katas-and-the-24-Key-Capabilities).
