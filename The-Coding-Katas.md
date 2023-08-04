@@ -1,5 +1,5 @@
 
-# About coding katas
+# What coding katas are about
 
 > Japanese culture influenced a lot of software and project management fields. 
 > Concepts like [Lean](https://apiumhub.com/?p=55302), [Kata](https://apiumhub.com/?p=4044), etc 
