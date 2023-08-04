@@ -10,7 +10,7 @@ The picture below illustrates how improvements in either of these 24 capabilitie
 enhance organizational performance, which in turn can be measured using the 
 [DORA metrics](https://cloud.google.com/blog/products/devops-sre/using-the-four-keys-to-measure-your-devops-performance).
 
-![Organizational health](../assets/organizational-health.png)
+![Organizational health](https://github.com/zhendrikse/tdd/blob/master/assets/organizational-health.png)
 
 Note that this is a capability model, [_not_ a maturity model](https://octopus.com/blog/devops-uses-capability-not-maturity)! 
 It is crucial that the team (together with the coach) 
