@@ -3,7 +3,12 @@
 The sections below tabulate the relation between 
 [the topics that are practiced in the katas](https://github.com/zhendrikse/tdd/tree/master/tdd-katas#readme)
 and the 
-[24 Key Capabilities to Drive Improvement in Software Delivery](https://itrevolution.com/articles/24-key-capabilities-to-drive-improvement-in-software-delivery/). 
+[24 Key Capabilities to Drive Improvement in Software Delivery](https://itrevolution.com/articles/24-key-capabilities-to-drive-improvement-in-software-delivery/).
+
+The 24 key capabilities are divided into a couple of subcategories. 
+Each category has its own table. The columns with the checkmarks and 
+crosses indicate which of the capabilities are covered by the coding 
+katas. A plus-minus sign indicates partial coverage.
 
 The picture below illustrates how improvements in either of these 24 capabilities 
 enhance organizational performance, which in turn can be measured using the 
