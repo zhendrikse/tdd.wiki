@@ -32,6 +32,13 @@ working as you become more fluent in practicing TDD. Indeed, it is much like pla
 
 ![Heuristics](https://github.com/zhendrikse/tdd/raw/master/assets/heuristics.png)
 
+It is exactly this combination of countless skills and heuristics that increases the 
+quality of your code so significantly (as we are effectively building quality in) 
+and hence boosts your confidence to such an extent that you are able to 
+promote your changes to production whenever is needed.
+Perhaps the best and most fun way to practice all of these skills is by 
+participating so-called [coding katas](https://github.com/zhendrikse/tdd/wiki/The-Coding-Katas).
+
 Last but not least, TDD is a lot of fun. This repository contains more than enough
 materials to learn everything about TDD and get up and running
 in the wink of an eye!
