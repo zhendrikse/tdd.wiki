@@ -79,3 +79,27 @@ public static List<Cell> iterateGameboard(final List<Cell> gameboard) {
 It immediately becomes clear why this principle is so important and 
 at the same time, it explains why comments in code are 
 generally speaking redundant.
+
+## Uncle Bob's cycles of TDD
+
+Doing TDD means you iteratively repeat the following three steps in _extremely small_ increments.
+This has been captured in what has become best known as
+[Uncle Bob's cycles of TDD](https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html):
+
+1. First we write a _failing_ test. It is important to make the test fail first, 
+   as this assures us the test actually works! We are allowed to write just so much 
+   test code, that makes the test fail. This includes compilation errors!
+2. Next we implement _just enough_ production code to make the test pass.
+3. We ask ourselves if there is anything that we can refactor, 
+   by applying e.g. the [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) principle.
+
+These rules make you switch constantly between the test and production 
+code bases, gradually making the test set more _specific_ and the 
+production code more _generic_. This is also known as 
+[test contra-variance](https://blog.cleancoder.com/uncle-bob/2017/10/03/TestContravariance.html).
+
+By ping-ponging back and forth between the production and test code, 
+you constantly try to write tests that force the code that is based
+on the-simplest-thing-that-could-possibly-work more generic. 
+Conversely, in the production code, you try to "trick" the test(s)
+by implementing just the bare minimum to make them pass.
