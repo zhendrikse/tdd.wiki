@@ -48,16 +48,22 @@ in the wink of an eye!
 ![Kent Beck](https://github.com/zhendrikse/tdd/blob/master/assets/kent_beck.png)
 _One of the founding fathers of test-driven development: [Kent Beck](https://en.wikipedia.org/wiki/Kent_Beck)._
 
-Kent Beck introduced the [four design rules](https://martinfowler.com/bliki/BeckDesignRules.html). After making the test pass, he (strictly) applies the [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) and the [reveal intent, hide implementation](https://dev.to/codingunicorn/reveal-intent-hide-implementation-42lc) principles.
+Kent Beck introduced the [four design rules](https://martinfowler.com/bliki/BeckDesignRules.html).
+After making a test pass, he (strictly) applies the [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) 
+and the [reveal intent, hide implementation](https://dev.to/codingunicorn/reveal-intent-hide-implementation-42lc) 
+principles.
 
-Last but not least, he also (again strictly) applies the simplest thing that could possibly work. This may actually be one of the trickiest practices to apply properly, as you will see.
+Last but not least, he also (again strictly) applies the simplest thing that could possibly work,
+which is also often referred to as the "fewest elements". 
+This may actually be one of the trickiest practices to apply properly, as you will see.
 
 ![Design rules](https://github.com/zhendrikse/tdd/blob/master/assets/design_rules.png)
+
 _Kent Beck's four design rules are in ascending order of priority: make the test pass, make the code so readable that it immediately reveals its intention, do not allow any code duplication, and always code the simplest thing that could possibly work &mdash; [Kent Beck](https://en.wikipedia.org/wiki/Kent_Beck)_
 
 One of the best examples to show the principle that code should express intent is probably 
 a code snippet from one of the possible solutions to the
-[game of life kata]() in Java. 
+[game of life kata](https://github.com/zhendrikse/tdd/blob/master/tdd-katas/game-of-life/game-of-life-java/README.md) (in Java). 
 
 ```java
 public static List<Cell> iterateGameboard(final List<Cell> gameboard) {
