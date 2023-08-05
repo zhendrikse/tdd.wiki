@@ -20,7 +20,9 @@ stages of learning.
 During each of these learning stages, more or less the same set of topics are practiced, 
 but gradually more and more in-depth. For example, such topics include TDD in unfriendly 
 environments, decoupling code from surroundings, deliberately improving code in small steps, etc.
-This concept is elaborated in the pictures below.
+This concept is elaborated in the pictures below. The original version was created together with 
+[Rob Westgeest](https://www.qwan.eu/#team) and has been redrawn in 
+[Excalidraw](https://excalidraw.com/). 
 
 ![Roadmap](https://github.com/zhendrikse/tdd/blob/master/assets/dojo-roadmap.png)
 
