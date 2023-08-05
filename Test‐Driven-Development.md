@@ -5,6 +5,8 @@ it is only a small part of what defines TDD. From its inception, TDD
 and eXtreme Programing have always been 
 [closely knitted](https://www.thoughtworks.com/en-sg/insights/blog/testing/xp-tdd). 
 
+![red-green-refactor](https://github.com/zhendrikse/tdd/blob/master/assets/red_green_refactor.png)
+
 TDD is best understood as a set of [skills and heuristics](https://www.qwan.eu/blog-by-tag#tag-test-driven-development) 
 that enable you to guarantee that every line of the code base contributes 
 to the expected behavior while clearly expressing its intent at the same time.
