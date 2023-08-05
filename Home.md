@@ -84,6 +84,8 @@ generally speaking redundant.
 
 ## Uncle Bob's cycles of TDD
 
+![Uncle Bob](https://github.com/zhendrikse/tdd/blob/master/assets/uncle_bob.png)
+
 Doing TDD means you iteratively repeat the following three steps in _extremely small_ increments.
 This has been captured in what has become best known as
 [Uncle Bob's cycles of TDD](https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html):
