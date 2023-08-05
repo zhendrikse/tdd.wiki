@@ -1,7 +1,20 @@
 # A systemic overview of DevOps
 
-The system diagram below explains the connection between organizational performance and 
-culture and skills. The culture and skills that are deliberately practiced with the
-coding katas.
+The systems thinking diagram below explains the connection between organizational 
+performance and culture and skills. The original diagram was created by 
+[Rob Westgeest](https://www.qwan.eu/#team) and has been recreated in 
+[Excalidraw](https://excalidraw.com/). 
+
+Green arrows indicate a proportional causal relation between the factors
+that can go both up and down. Red arrows depict reciprocal causal 
+relations.
+
+In this diagram you can see that culture and skills improve the batch
+size of changes, i.e. they make them (significantly) smaller. It is 
+exactly these skills that are positively reinforced by practicing 
+the coding katas with TDD. Last but not least, the culture is nudged
+into the right direction during the coding dojos, where people learn
+and stimulate one another to build quality in! 
 
 ![Systemic overview](https://github.com/zhendrikse/tdd/blob/master/assets/devops-systemic-17.png)
+**Systems thinking DevOps**  
