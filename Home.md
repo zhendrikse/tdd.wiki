@@ -28,7 +28,7 @@ To illustrate this connection, consider the diagram below (inspired by [Rob West
 When going through the regular red, green, and refactor phases of TDD, 
 you’ll notice that there are many heuristics, skills, and principles continually being applied. 
 This happens very consciously at first but becomes gradually more ingrained in your way of 
-working as you become more fluent in practicing TDD. Indeed, it is much like playing the piano!
+working as you become more fluent in practicing TDD.
 
 ![Heuristics](https://github.com/zhendrikse/tdd/raw/master/assets/heuristics.png)
 
