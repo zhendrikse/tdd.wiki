@@ -98,8 +98,14 @@ code bases, gradually making the test set more _specific_ and the
 production code more _generic_. This is also known as 
 [test contra-variance](https://blog.cleancoder.com/uncle-bob/2017/10/03/TestContravariance.html).
 
-By ping-ponging back and forth between the production and test code, 
+By constantly going back and forth between the production and test code, 
 you constantly try to write tests that force the code that is based
 on the-simplest-thing-that-could-possibly-work more generic. 
 Conversely, in the production code, you try to "trick" the test(s)
 by implementing just the bare minimum to make them pass.
+
+To summarize, we continuously ping back and forth between our production code 
+and our specifications (test code). We do this in the _smallest increments_ 
+that we can possibly think of. We may want to keep ourselves in check by requiring 100% 
+code coverage at all times. If we get below 100%, apparently we "managed" to write code 
+before we had a test for it. Remember that this spoils the whole idea of TDD!
