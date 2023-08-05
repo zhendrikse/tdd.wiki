@@ -5,9 +5,13 @@ performance and culture and skills. The original diagram was created by
 [Rob Westgeest](https://www.qwan.eu/#team) and has been recreated in 
 [Excalidraw](https://excalidraw.com/). 
 
-Green arrows indicate a proportional causal relation between the factors
+Green arrows indicate a proportional causal relation between factors
 that can go both up and down. Red arrows depict reciprocal causal 
-relations.
+relations. A self reinforcing feedback loop can be observed as soon
+as one gives in to the urge to introduce controls and/or approvals
+into the mix. Instead of improving the software delivery process,
+the opposite is achieved. Even worse, as the negative feedback
+loop implies, the opposite effect is a continuous process! 
 
 In this diagram you can see that culture and skills improve the batch
 size of changes, i.e. they make them (significantly) smaller. It is 
