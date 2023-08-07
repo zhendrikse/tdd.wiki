@@ -8,19 +8,24 @@ Examples of such
 dependencies are databases, file systems, networks, etc.
 So isn't it inevitable then that my tests (gradually) become slow?
 
-
 Since some of the coding katas in this repository specifically address 
 this topic, this page explains the required concepts that are common
 to all these katas. These concepts all fall under the umbrella of what's
 generally known as the 
 [Hexagonal Architecture](http://alistair.cockburn.us/Hexagonal+architecture) 
-(a.k.a. Ports and Adapters).
+(a.k.a. Ports and Adapters). Uncle Bob recoined this concept as 
+[clean architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html).
 
+For the coding katas, the most important concepts to apply are dependency
+inversion and (ports and) adapters. 
 
+![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch.png)
 
- 
+The idea is to think in terms of the domain model and to make the 
+external information sinks and sources comply with our domain model
+(and not the other way around!). 
 
-https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch.png
+By simultaneously applying the adapter pattern (which is polymorphic by
+definition), we keep our system under development testable.
 
-https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
-
+![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch-unit.png)
