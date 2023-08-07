@@ -47,8 +47,12 @@ inversion and (ports and) adapters.
   
 ![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch.png)
 
-By simultaneously applying 
+A good read is the 
+[Ports and adapters as they should be](https://medium.com/wearewaes/ports-and-adapters-as-they-should-be-6aa5da8893b)
+post by Felipe Flores.
+By realizing the ports &amp; adapters by using
 [the adapter pattern](https://refactoring.guru/design-patterns/adapter) 
-(which is polymorphic by definition), we keep our system under development testable.
+(which is polymorphic by definition), we can keep our system under 
+development testable all of the time.
 
 ![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch-unit.png)
