@@ -112,7 +112,7 @@ So let’s try this out:
 ;=> (#{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10})
 ```
 
-Okay, so the above example is not exactly optimal. It forms each set many times. Since we were only interested in one solution, however, we can just add first to the call if the helper:
+Okay, so the above example is not exactly optimal. It forms each set many times. Since we were only interested in one solution, however, we can just add `first` to the call if the helper:
 
 ```clojure
 (defn subset-sum [a-set target]
