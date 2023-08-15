@@ -74,7 +74,7 @@ Here’s one possible way to implement it:
 
 So the main thing that happens inside `subset-sum-helper`. First of all, always check if we have found a valid solution. Here it’s checked with
 
-```
+```clojure
   (if (= (sum current-set) target)
     [current-set]
 ```
