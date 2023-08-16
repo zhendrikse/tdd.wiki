@@ -126,8 +126,8 @@ Finally, we return each such `solution` in a sequence.
 So let’s try this out:
 
 ```clojure
-user=> (def with-target-of identity)
-user=> (subsets-from #{1 3 4 10 9 23} (with-target-of 20))
+user=> (def with-target-sum-of identity)
+user=> (subsets-from #{1 3 4 10 9 23} (with-target-sum-of 20))
 ;=> (#{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10})
 ```
 
