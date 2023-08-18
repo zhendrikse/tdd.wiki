@@ -38,21 +38,18 @@ So let's elaborate a bit on this topic.
 ## A simple backtracking example in Clojure
 
 This section is based on 
-[the Sudoku exercise](http://iloveponies.github.io/120-hour-epic-sax-marathon/sudoku.html) 
-that is part of the Clojure course taught at the 
-computer science department of the University of Helsinki.
+[the Sudoku exercise](http://iloveponies.github.io/120-hour-epic-sax-marathon/sudoku.html)
+that is part of the Clojure course at the Department of Computer Science at the 
+University of Helsinki.
 
 Subset sum is a classic problem. You are given a set of numbers, 
 such as the set `#{1 2 10 5 7}` and another number, let's say `23`.
 
-The puzzle is to find out 
-if there is some subset of the original set that 
-has a sum that is equal to the target number. 
+The problem is to find out if there is a subset of the original set that has a sum equal to the target number.
 
-Let's see how we may solve this by implementing a brute-force approach
-based on a backtracking search.
+Let's see how we can solve this by implementing a brute-force approach based on a backtracking search.
 
-Here’s one possible way to implement it:
+Here's a possible implementation:
 
 ```clojure
 (defn sum-from [a-sequence]
@@ -131,17 +128,18 @@ user=> (subsets-from #{1 3 4 10 9 23} (with-target-sum-of 20))
 ;=> (#{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10} #{1 9 10})
 ```
 
-Okay, so the above example is not exactly optimal. 
+Okay, so the example above is not exactly optimal. 
 It forms each set many times. 
-Since we were only interested in one solution, 
-we can just add `first` to the call if the helper:
+Since we are only interested in one solution, 
+we can just add `first` to the call to
+the `subset-from` function:
 
 ```clojure
 (defn subsets-from [a-set with-target-sum]
   (first subset-from a-set #{} with-target-sum)))
 ```
 
-And due to the way Clojure uses laziness, 
-this actually cuts the computation after a solution is found 
-(well, to be exact, after 32 solutions have been found due to 
+And because of the way Clojure uses laziness, 
+this actually shortens the computation after a solution has been found 
+(well, to be precise, after 32 solutions have been found, due to the way 
 the way Clojure chunks lazy sequences).
