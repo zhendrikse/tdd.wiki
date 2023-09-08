@@ -1,8 +1,34 @@
 # Communication with the outside world
 
+This page is about the hexagonal architecture.
+
+![Ports and adapters](https://github.com/zhendrikse/tdd/raw/master/assets/ports-and-adapters-architecture.svg)
+
+The above picture has been taken from 
+[Growing Object-Oriented Software Guided by Tests](http://www.growing-object-oriented-software.com/figures.html)
+by Steve Freeman and Nat Pryce ([Creative Commons License](http://creativecommons.org/licenses/by-sa/4.0/)).
+
+The central idea here is to move the dependencies to external systems
+to the boundaries of your domain model. By defining ports (realized as interfaces)
+and adapters (implementations of these interfaces that connect to the
+external system), we
+
+- Prevent externalities leaking into our system, such as relational data models, 
+  JSON and/or XML message structures, and so forth.
+- Make it easy to plug in fakes and stubs into our ports, which in turn keeps
+  our tests independent of the external systems and guarantees that they remain fast!
+
+Since some of the coding katas in this repository specifically address 
+this topic, this page discusses the required concepts that are common
+to all these katas. These concepts all fall under the umbrella of what's
+generally known as the 
+[Hexagonal Architecture](http://alistair.cockburn.us/Hexagonal+architecture) 
+(a.k.a. Ports and Adapters). Uncle Bob elaborated on this concept and coined it the 
+[clean architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html).
+
 ## TDD and communication with external systems
 
-A question that is often raised is: how do I practice TDD when I
+A question that is often raised is: How do I practice TDD when I
 have to deal with the dependencies of my system to the outside world?
 Examples of such dependencies are databases, file systems, networks, etc.
 So isn't it inevitable then that I eventually have to include 
@@ -16,16 +42,9 @@ principle. A good but somewhat long read about this topic is also
 Martin Fowler's well-known 
 [mocks aren't stubs](https://martinfowler.com/articles/mocksArentStubs.html).
 
-Since some of the coding katas in this repository specifically address 
-this topic, this page discusses the required concepts that are common
-to all these katas. These concepts all fall under the umbrella of what's
-generally known as the 
-[Hexagonal Architecture](http://alistair.cockburn.us/Hexagonal+architecture) 
-(a.k.a. Ports and Adapters). Uncle Bob made this concept known as 
-[clean architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html).
-
-For the coding katas, the most important concepts to apply are dependency
-inversion and (ports and) adapters. 
+So what do we do then when mocks are not meant to be used for this purpose?
+The answer is to apply dependency
+inversion and to use so-called ports and adapters. 
 
 - [Dependency Inversion](https://stackify.com/dependency-inversion-principle/) 
   is the last of the five well-known
@@ -52,7 +71,7 @@ A good read is the
 post by Felipe Flores.
 By realizing the ports &amp; adapters by using
 [the adapter pattern](https://refactoring.guru/design-patterns/adapter) 
-(which is polymorphic by definition), we can keep our system under 
+(which is polymorphic by definition), we keep our system under 
 development testable all of the time.
 
 ![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch-unit.png)
