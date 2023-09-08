@@ -2,7 +2,7 @@
 
 This page is about the hexagonal architecture.
 
-![Ports and adapters](https://github.com/zhendrikse/tdd/raw/master/assets/ports-and-adapters-architecture.svg)
+![Ports and adapters](https://github.com/zhendrikse/tdd/raw/master/assets/ports-and-adapters-architecture.svg?sanitize=true)
 
 The above picture has been taken from 
 [Growing Object-Oriented Software Guided by Tests](http://www.growing-object-oriented-software.com/figures.html)
