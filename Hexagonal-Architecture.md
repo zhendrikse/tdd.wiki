@@ -45,6 +45,8 @@ Martin Fowler's well-known
 So what do we do then when mocks are not meant to be used for this purpose?
 The answer is to apply dependency
 inversion and to use so-called ports and adapters. 
+  
+![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch.png)
 
 - [Dependency Inversion](https://stackify.com/dependency-inversion-principle/) 
   is the last of the five well-known
@@ -63,8 +65,6 @@ inversion and to use so-called ports and adapters.
   [this article](https://codesoapbox.dev/ports-adapters-aka-hexagonal-architecture-explained/),
   "The main principle of the Ports &amp; Adapters architecture is to have 
   inputs and outputs on the edges of technology-agnostic code". 
-  
-![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch.png)
 
 A good read is the 
 [Ports and adapters as they should be](https://medium.com/wearewaes/ports-and-adapters-as-they-should-be-6aa5da8893b)
