@@ -115,7 +115,7 @@ that we can possibly think of. We may want to keep ourselves in check by requiri
 code coverage at all times. If we get below 100%, apparently we "managed" to write code 
 before we had a test for it. Remember that this spoils the whole idea of TDD!
 
-#References
+# References
 
 ## TDD Heuristics
 - [What is a heuristic](https://www.qwan.eu/2021/10/13/what-is-a-heuristic.html) 
