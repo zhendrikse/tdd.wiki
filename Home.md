@@ -114,3 +114,18 @@ and our specifications (test code). We do this in the _smallest increments_
 that we can possibly think of. We may want to keep ourselves in check by requiring 100% 
 code coverage at all times. If we get below 100%, apparently we "managed" to write code 
 before we had a test for it. Remember that this spoils the whole idea of TDD!
+
+#References
+
+## TDD Heuristics
+- [What is a heuristic](https://www.qwan.eu/2021/10/13/what-is-a-heuristic.html) 
+- [Think about design in the test](https://www.qwan.eu/2021/06/28/tdd-think-about-design-in-test.html)
+- [Wishful thinking](https://www.qwan.eu/2021/07/01/tdd-wishful-thinking.html)
+- [Start with expectation](https://www.qwan.eu/2021/07/05/tdd-start-with-expectation.html)
+- [0, 1, N](https://www.qwan.eu/2021/07/09/tdd-0-1-n.html)
+- [Act dumb in implementation](https://www.qwan.eu/2021/07/12/tdd-act-dumb-in-implementation.html)
+- [Faking & Cheating](https://www.qwan.eu/2021/07/20/tdd-faking-cheating.html)
+- [Test name describes the action and the expected result](https://www.qwan.eu/2021/07/27/tdd-naming-tests.html)
+- [Given-When-Then or Arrange-Act-Assert](https://www.qwan.eu/2021/09/02/tdd-given-when-then.html)
+- [One (conceptual) assert per test](https://www.qwan.eu/2021/08/27/tdd-one-assert-per-test.html)
+- [Glanceable tests](https://www.qwan.eu/2021/09/27/tdd-glanceable-tests.html)
