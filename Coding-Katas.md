@@ -19,7 +19,7 @@ and this collection is no exception to that general rule. As the saying goes,
 practice makes perfect, and the same holds for (coding) katas: preferably 
 you make them your own by repeating them _time and again_.
 
-And although the saying goes that practice makes perfect, the reality is 
+Although the saying goes that practice makes perfect, the reality is 
 that code almost never reaches a perfect state: you can always find ways to 
 further improve your code and your skill(s). There are always new ways to become 
 more proficient and faster. Luckily, it turns out that mastery is one of
@@ -115,7 +115,7 @@ For each `element`, `solution` gets bound to each element of the recursive call.
                                   has-target-sum)]
 ```
 
-And this is the reason we returned a vector in the base case so 
+This is the reason we returned a vector in the base case so 
 that we can use `for` in this way. 
 
 Finally, we return each such `solution` in a sequence.
@@ -143,3 +143,9 @@ And because of the way Clojure uses laziness,
 this actually shortens the computation after a solution has been found 
 (well, to be precise, after 32 solutions have been found, due to the way 
 the way Clojure chunks lazy sequences).
+
+## References
+
+- [A curated list of programming katas](https://hackmd.io/@pierodibello/A-curated-list-of-programming-kata#A-curated-list-of-programming-kata)
+- [Awesome katas](https://github.com/gamontal/awesome-katas#readme)
+- [Kata-Log](https://kata-log.rocks/)
