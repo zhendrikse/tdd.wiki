@@ -5,7 +5,9 @@
 > right into a typical scrum team to help define stories and define 
 > agreeable estimations. -- [How we do Example Mapping at Harver](https://www.linkedin.com/pulse/how-we-do-example-mapping-harver-phil-mander/)
 
-Example mapping seamlessly fits in with TDD, as is discussed in that very same article.
+Example mapping seamlessly fits in with TDD, as is discussed in that very same article and shown in the figure below.
+
+<img alt="ATDD" src="https://github.com/zhendrikse/tdd/raw/master/assets/atdd.png" width="40%" height="40%"/>
 
 ## Example mapping in a nutshell
 
@@ -16,7 +18,7 @@ In an example mapping session, we can roughly identify the following steps:
 3. For each of the business rules, come up with one or more examples
 4. Write down any questions that cannot be answered by anybody in the room.
 
-![Example mapping](https://github.com/zhendrikse/tdd/raw/master/assets/example-mapping.png)
+<img alt="Example mapping" src="https://github.com/zhendrikse/tdd/raw/master/assets/example-mapping.png" width="60%" height="60%"/>
 
 The image above is based on the [Scrumblr](http://scrumblr.ca/) board running in 
 [this replit repository](https://scrumblr.zwh.repl.co/Example%20mapping). 
@@ -36,7 +38,7 @@ Note that if you end up with
 As an example, another user story related to the reservation of train tickets
 is given below:
 
-![Ticket cancellation](https://github.com/zhendrikse/tdd/raw/master/assets/ticket-cancellation.png)
+<img alt="Ticket cancellation" src="https://github.com/zhendrikse/tdd/raw/master/assets/ticket-cancellation.png" width="60%" height="60%"/>
 
 
 ## Example mapping References
