@@ -1,6 +1,6 @@
 # Relation of the katas with the 24 Key Capabilities
 
-The sections below tabulate the relation between 
+This page elaborates on the relationship between 
 [the topics that are practiced in the katas](https://github.com/zhendrikse/tdd/tree/master/tdd-katas#readme)
 and the 
 [24 Key Capabilities to Drive Improvement in Software Delivery](https://itrevolution.com/articles/24-key-capabilities-to-drive-improvement-in-software-delivery/).
@@ -23,6 +23,32 @@ Note that this is a capability model, [_not_ a maturity model](https://octopus.c
 It is crucial that the team (together with the coach) 
 continually reassess its proficiency in order to determine which improvements on which 
 capabilities will result in the greatest return on investment.
+
+# Intermezzo: The attraction of maturity models as the lure of the Sirens
+
+Personally, I have never really understood the appeal of the various and seemingly ubiquitous maturity models, if only because of their inherent pejorative connotation: as if a team is still in some kind of infantile phase. They need to come out of it, under the watchful eye of a trainer/coach, in order to eventually reach a certain imposed level of maturity. What a nice way to start as a coach.
+
+How great was the celebration of recognition when I started reading the now-famous book Accelerate, where I came across a little rant about these maturity models on pages six and seven. Instead, the book recommends what it calls capability models, in which improvements in a set of capabilities are continuously sought in an iterative way.
+
+The book states that maturity models are characterized by:
+
+- Providing a context-independent answer
+- Emphasizing a fixed partial result/maturity level
+- Encouraging standards rather than experimentation and innovation
+- Assuming a linear progression
+
+The superiority of capability models therefore lies in the fact that they:
+
+- Commit to continuous improvement
+- Are based on the measurement of outcomes (e.g. DORA metrics)
+- Are dynamic, adaptive and multi-dimensional
+- Address an ever-changing and evolving environment/market
+
+Ideally, the coach's craft is to iteratively determine with the team which capability (or set of capabilities) they can best develop in order to continuously achieve the most profitable improvement at that time  (for fun, compare this to the Toyota improvement kata).
+
+In short: because of their KPI-like nature, maturity models seem to exert a powerful attraction on many organizations: the seductive but at the same time fatal call of the Sirens. Hopefully, it is clear that only capability models are truly compatible with agile thinking, and that maturity models are at odds with it.
+
+# Coverage of the 24 key capabilities by practicing the katas
 
 ## Continuous Delivery Capabilities
 
