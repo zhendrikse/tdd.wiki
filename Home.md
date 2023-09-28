@@ -129,3 +129,8 @@ before we had a test for it. Remember that this spoils the whole idea of TDD!
 - [Given-When-Then or Arrange-Act-Assert](https://www.qwan.eu/2021/09/02/tdd-given-when-then.html)
 - [One (conceptual) assert per test](https://www.qwan.eu/2021/08/27/tdd-one-assert-per-test.html)
 - [Glanceable tests](https://www.qwan.eu/2021/09/27/tdd-glanceable-tests.html)
+
+## Code smells and refactoring
+- [Catalog of refactorings](https://refactoring.com/catalog/) by Martin Fowler
+- [Refactoring Guru](https://refactoring.guru/) makes it easy for you to discover everything you need to know about refactoring, design patterns, SOLID principles, and other smart programming topics
+- [Branching by abstraction](https://www.martinfowler.com/bliki/BranchByAbstraction.html)
