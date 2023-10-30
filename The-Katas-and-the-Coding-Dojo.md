@@ -35,7 +35,8 @@ the valuable thing any participant can bring to the table!
 Also, some of the most obvious questions that may come to mind 
 are answered below.
 
-### What general programming skills are required?
+<details>
+<summary>What general programming skills are required?</summary>
 
 These katas are intended for people who want to learn TDD. Some basic programming experience is required, 
 such as knowing what a class is, what an object is, what a primitive is, what exception handling 
@@ -44,8 +45,10 @@ entails, and how to write conditionals and loops.
 Although not strictly required, it will also definitely help if you are already familiar with concepts such as 
 [encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) and the 
 [single responsibility principle](https://en.wikipedia.org/wiki/Single-responsibility_principle).
+</details>
 
-### Is there a preferred programming language?
+<details>
+<summary>Is there a preferred programming language?</summary>
 
 No, there isn't. There are cookie-cutter templates for many languages available,
 but even if there aren't any for your favorite programming language, you can still
@@ -53,3 +56,8 @@ do many of the katas. Moreover, the programming language is kind of irrelevant f
 practicing the various aspects that are being addressed. I have facilitated 
 many [coding dojos](https://codingdojo.org/WhatIsCodingDojo/) where multiple participants were exposed to 
 e.g. Python for the first time, and they managed pretty soon pretty well.
+</details>
+
+# References
+
+- [The many sides of pair programming and the importance of deliberate practice of it](https://www.linkedin.com/pulse/many-sides-pair-programming-importance-deliberate-practice-paul-cox/)
