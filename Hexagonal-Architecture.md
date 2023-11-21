@@ -75,3 +75,6 @@ By realizing the ports &amp; adapters by using
 development testable all of the time.
 
 ![Hexagonal architecture](https://github.com/zhendrikse/tdd/raw/master/assets/hex-arch-unit.png)
+
+Another good web site with project structure and code examples is
+[Hexagonal Me](https://jmgarridopaz.github.io/).
