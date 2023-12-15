@@ -73,22 +73,25 @@ as opposed to horizontal slicing, where user stories are sliced into pieces of
 technical work that either doesn't appeal to users or even worse, 
 isn't understood at all by users. 
 
-Summarizing, the challenge is to always slice user stories _vertically_, so that 
-each user story remains valuable, however small that added value may be!
+In summary, story slicing boils down to the art of making the slices as thin as possible
+_while at the same time_ retaining business value for each slice.
 
 ![vertical user stories](https://github.com/zhendrikse/tdd/raw/master/assets/vertical_user_stories.png)
 
 Image credits: [Elephant Carpaccio facilitation guide](https://docs.google.com/document/d/1TCuuu-8Mm14oxsOnlk8DqfZAA1cvtYu9WGv67Yj_sSk/pub)
 
-Story slicing boils down to the art of making the slices as thin as possible
-_while at the same time_ retaining business value for each slice
+Once a user story is small enough, i.e. multiple user stories can be 
+picked up in one sprint, a user story may be split further into tasks.
+Tasks usually contain technical hints for the developers and make sure
+everybody can monitor the progress of a user story or, notice an impediment
+once a task "gets stuck" in the progress lane of the scrum board.
 
 ![sliced user stories](https://github.com/zhendrikse/tdd/raw/master/assets/sliced_user_stories.png)
 
 Image credits: [Elephant Carpaccio facilitation guide](https://docs.google.com/document/d/1TCuuu-8Mm14oxsOnlk8DqfZAA1cvtYu9WGv67Yj_sSk/pub)
 
-This is of utmost importance, as the value delivered is maximized as early as
-possible. This is caused by the fact that frequent and early delivery 
+Having small user stories is of utmost importance, as the value delivered 
+is maximized as early as possible. This is reinforced by the fact that frequent and early delivery 
 enables users to use to product much sooner thus providing the opportunity
 to give feedback as well as reprioritization requests to the product owner. 
 
@@ -98,3 +101,20 @@ Image credits: [Elephant Carpaccio facilitation guide](https://docs.google.com/d
 
 ## Techniques for slicing stories
 
+User stories may be split by
+- business rules/capabilities offered
+  - user roles, e.g. customers, administrators, help desk employees, etc. 
+  - target devices such as mobile phones and web browsers.
+  - CRUD boundaries
+  - Happy flow and other paths
+- Zero/One/Many approach
+  - What happens if we are dealing with nothing?
+  - What happens if we are dealing with one thing?
+  - What happens if we are dealing with many things?
+- Walking skeleton
+
+## References for slicing stories
+
+- [10 techniques to Agile Split User Stories](https://ancaonuta.medium.com/how-to-split-user-stories-b55f20ea0a4e)
+- [Story splitting cheat sheet](https://agileforall.com/wp-content/uploads/2009/10/Story-Splitting-Cheat-Sheet.pdf)
+- [The Humanizing Work Guide to Splitting User Stories](https://www.humanizingwork.com/the-humanizing-work-guide-to-splitting-user-stories/) and story splitting flow chart contained therein
