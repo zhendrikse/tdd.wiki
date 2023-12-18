@@ -74,11 +74,10 @@ technical work that either doesn't appeal to users or even worse,
 isn't understood at all by users. 
 
 In summary, story slicing boils down to the art of making the slices as thin as possible
-_while at the same time_ retaining business value for each slice.
+_while at the same time_ retaining business value for each slice. This means that a typical
+user story involves _all_ the "layers" that make up an application.
 
 ![vertical user stories](https://github.com/zhendrikse/tdd/raw/master/assets/vertical_user_stories.png)
-
-Image credits: [Elephant Carpaccio facilitation guide](https://docs.google.com/document/d/1TCuuu-8Mm14oxsOnlk8DqfZAA1cvtYu9WGv67Yj_sSk/pub)
 
 Once a user story is small enough, i.e. multiple user stories can be 
 picked up in one sprint, a user story may be split further into tasks.
