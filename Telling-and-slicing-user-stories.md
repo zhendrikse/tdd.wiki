@@ -77,7 +77,7 @@ In summary, story slicing boils down to the art of making the slices as thin as 
 _while at the same time_ retaining business value for each slice. This means that a typical
 user story involves _all_ the "layers" that make up an application.
 
-![vertical user stories](https://github.com/zhendrikse/tdd/raw/master/assets/vertical_user_stories.png)
+<img alt="vertical user stories" src="https://github.com/zhendrikse/tdd/raw/master/assets/vertical_user_stories.png" width="25%" height="25%"/>
 
 Once a user story is small enough, i.e. multiple user stories can be 
 picked up in one sprint, a user story may be split further into tasks.
@@ -85,7 +85,7 @@ Tasks usually contain technical hints for the developers and make sure
 everybody can monitor the progress of a user story or, notice an impediment
 once a task "gets stuck" in the progress lane of the scrum board.
 
-![sliced user stories](https://github.com/zhendrikse/tdd/raw/master/assets/sliced_user_stories.png)
+![sliced user stories](https://github.com/zhendrikse/tdd/blob/master/presentations/images/sliced_user_stories.png)
 
 Image credits: [Elephant Carpaccio facilitation guide](https://docs.google.com/document/d/1TCuuu-8Mm14oxsOnlk8DqfZAA1cvtYu9WGv67Yj_sSk/pub)
 
@@ -94,7 +94,7 @@ is maximized as early as possible. This is reinforced by the fact that frequent 
 enables users to use to product much sooner thus providing the opportunity
 to give feedback as well as reprioritization requests to the product owner. 
 
-![vertical user stories](https://github.com/zhendrikse/tdd/raw/master/assets/value_delivered.png)
+![vertical user stories](https://github.com/zhendrikse/tdd/blob/master/presentations/images/value_delivered.png)
 
 Image credits: [Elephant Carpaccio facilitation guide](https://docs.google.com/document/d/1TCuuu-8Mm14oxsOnlk8DqfZAA1cvtYu9WGv67Yj_sSk/pub)
 
