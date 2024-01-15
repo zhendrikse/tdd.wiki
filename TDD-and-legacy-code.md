@@ -21,4 +21,5 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 # References
 
 - Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
+- [7 techniques to regain control of your legacy codebase](https://understandlegacycode.com/blog/7-techniques-to-regain-control-of-legacy/)
 - [What NOT to fix in a Legacy Codebase](https://www.osedea.com/en/blog/what-not-to-fix-legacy-codebase)
