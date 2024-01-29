@@ -21,5 +21,8 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 # References
 
 - Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
+- [TDD and legacy code: creating a snapshot with approval tests](https://medium.com/ns-techblog/tdd-and-legacy-code-creating-a-snapshot-with-approval-tests-252327b6c72e) 
+- [TDD and legacy code: moving behavior back to where it belongs](https://medium.com/ns-techblog/tdd-and-legacy-code-moving-behavior-back-to-where-it-belongs-db0a7ef8575f)
+- [Splitting up a monolith using a team first approach](https://medium.com/ns-techblog/splitting-up-a-monolith-using-a-team-first-approach-5387b51efda0)
 - [7 techniques to regain control of your legacy codebase](https://understandlegacycode.com/blog/7-techniques-to-regain-control-of-legacy/)
 - [What NOT to fix in a Legacy Codebase](https://www.osedea.com/en/blog/what-not-to-fix-legacy-codebase)
