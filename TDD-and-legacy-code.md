@@ -20,6 +20,7 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 
 # References
 
+- Nicolas Carlo on separating infrastructure (tests) from domain (tests): [If you mock, are you even testing?](https://understandlegacycode.com/blog/if-you-mock-are-you-even-testing/)
 - Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
 - [TDD and legacy code: creating a snapshot with approval tests](https://medium.com/ns-techblog/tdd-and-legacy-code-creating-a-snapshot-with-approval-tests-252327b6c72e) 
 - [TDD and legacy code: moving behavior back to where it belongs](https://medium.com/ns-techblog/tdd-and-legacy-code-moving-behavior-back-to-where-it-belongs-db0a7ef8575f)
