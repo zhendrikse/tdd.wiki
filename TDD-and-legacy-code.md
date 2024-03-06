@@ -20,6 +20,7 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 
 # References
 
+- [Awesome legacy systems](https://github.com/feststelltaste/awesome-legacy-systems), a curated list of awesome resources and links about tackling legacy systems that gives hope.
 - Nicolas Carlo on separating infrastructure (tests) from domain (tests): [If you mock, are you even testing?](https://understandlegacycode.com/blog/if-you-mock-are-you-even-testing/)
 - Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
 - [TDD and legacy code: creating a snapshot with approval tests](https://medium.com/ns-techblog/tdd-and-legacy-code-creating-a-snapshot-with-approval-tests-252327b6c72e) 
