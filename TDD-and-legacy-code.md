@@ -29,3 +29,5 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 - [Splitting up a monolith using a team first approach](https://medium.com/ns-techblog/splitting-up-a-monolith-using-a-team-first-approach-5387b51efda0)
 - [7 techniques to regain control of your legacy codebase](https://understandlegacycode.com/blog/7-techniques-to-regain-control-of-legacy/)
 - [What NOT to fix in a Legacy Codebase](https://www.osedea.com/en/blog/what-not-to-fix-legacy-codebase)
+- [Reveal code structure using a word counter](https://understandlegacycode.com/blog/reveal-long-methods-structure-with-online-word-counter/)
+- [When is it the best time to refactor?](https://understandlegacycode.com/blog/when-is-the-best-time-to-refactor/)
