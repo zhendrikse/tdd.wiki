@@ -22,12 +22,18 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 
 - [Awesome legacy systems](https://github.com/feststelltaste/awesome-legacy-systems), a curated list of awesome resources and links about tackling legacy systems that gives hope.
 - Nicolas Carlo on separating infrastructure (tests) from domain (tests): [If you mock, are you even testing?](https://understandlegacycode.com/blog/if-you-mock-are-you-even-testing/)
-- Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
 - [TDD and legacy code: creating a snapshot with approval tests](https://medium.com/ns-techblog/tdd-and-legacy-code-creating-a-snapshot-with-approval-tests-252327b6c72e) 
 - [TDD and legacy code: moving behavior back to where it belongs](https://medium.com/ns-techblog/tdd-and-legacy-code-moving-behavior-back-to-where-it-belongs-db0a7ef8575f)
 - [An article](https://understandlegacycode.com/blog/are-wrapper-functions-bad-design/) about the [middle man](https://wiki.c2.com/?MiddleMan) and [train wreck](https://wiki.c2.com/?TrainWreck) code smells.
 - [Splitting up a monolith using a team first approach](https://medium.com/ns-techblog/splitting-up-a-monolith-using-a-team-first-approach-5387b51efda0)
-- [7 techniques to regain control of your legacy codebase](https://understandlegacycode.com/blog/7-techniques-to-regain-control-of-legacy/)
 - [What NOT to fix in a Legacy Codebase](https://www.osedea.com/en/blog/what-not-to-fix-legacy-codebase)
+
+## Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
+
+- [7 techniques to regain control of your legacy codebase](https://understandlegacycode.com/blog/7-techniques-to-regain-control-of-legacy/)
 - [Reveal code structure using a word counter](https://understandlegacycode.com/blog/reveal-long-methods-structure-with-online-word-counter/)
 - [When is it the best time to refactor?](https://understandlegacycode.com/blog/when-is-the-best-time-to-refactor/)
+- [Elevate Your Coding: Efficient Practices for Refactoring Katas](https://understandlegacycode.com/blog/efficiently-practice-refactoring-katas/)
+- [What is Wrong With Boolean Parameters](https://understandlegacycode.com/blog/what-is-wrong-with-boolean-parameters/)
+- [Refactoring... but at scale!](https://understandlegacycode.com/blog/key-points-of-refactoring-at-scale/)
+
