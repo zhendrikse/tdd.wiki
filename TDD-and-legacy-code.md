@@ -30,6 +30,7 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 
 ## Nicolas Carlo shares tips &amp; tricks to work with Legacy Code on his blog: [understandlegacycode.com](https://understandlegacycode.com/)
 
+- [The key points of Working Effectively with Legacy Code](https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/)
 - [7 techniques to regain control of your legacy codebase](https://understandlegacycode.com/blog/7-techniques-to-regain-control-of-legacy/)
 - [Reveal code structure using a word counter](https://understandlegacycode.com/blog/reveal-long-methods-structure-with-online-word-counter/)
 - [When is it the best time to refactor?](https://understandlegacycode.com/blog/when-is-the-best-time-to-refactor/)
