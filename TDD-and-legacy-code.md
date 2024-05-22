@@ -37,4 +37,5 @@ as you may sometimes encounter code without (sufficient) tests, but the code [re
 - [Elevate Your Coding: Efficient Practices for Refactoring Katas](https://understandlegacycode.com/blog/efficiently-practice-refactoring-katas/)
 - [What is Wrong With Boolean Parameters](https://understandlegacycode.com/blog/what-is-wrong-with-boolean-parameters/)
 - [Refactoring... but at scale!](https://understandlegacycode.com/blog/key-points-of-refactoring-at-scale/)
+- [When should you stop refactoring Legacy Code?](https://understandlegacycode.com/blog/when-should-you-stop-refactoring-legacy-code/)
 
